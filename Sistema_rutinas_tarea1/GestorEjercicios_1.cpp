@@ -336,16 +336,16 @@ void GestorEjercicios::cargarDatosDemostracion() {
     catalogo.push_back(new EjercicioFuerza("EJ10","Plancha",      "Core",       10, 2, 3,  1));
 
     // Clientes de ejemplo
-    clientes.push_back(new Cliente("C001", "Ana",    "Garcia", "ana@mail.com",    28));
-    clientes.push_back(new Cliente("C002", "Carlos", "Lopez",  "carlos@mail.com", 35));
+    clientes.push_back(new Cliente("C001", "Lucciano",    "Suazo", "lucciano@gmail.com",    28));
+    clientes.push_back(new Cliente("C002", "Benjamin", "Gonzalez",  "pelotudo23@gmail.com", 35));
 
     // Entrenadores de ejemplo
-    entrenadores.push_back(new Entrenador("ENT001", "Pedro",  "Ramirez", "Musculacion"));
+    entrenadores.push_back(new Entrenador("ENT001", "Simon",  "Saavedra", "Musculacion"));
     entrenadores.push_back(new Entrenador("ENT002", "Claudia","Vega",    "Cardio y Funcional"));
 
     // Asignar clientes a entrenadores
-    entrenadores[0]->asignarCliente(clientes[0]); // Pedro -> Ana
-    entrenadores[1]->asignarCliente(clientes[1]); // Claudia -> Carlos
+    entrenadores[0]->asignarCliente(clientes[0]); // Simon -> Lucciano
+    entrenadores[1]->asignarCliente(clientes[1]); // Claudia -> Benjamin
 
     cout << "  [Sistema] Datos de demostracion cargados: "
          << catalogo.size()    << " ejercicios, "
